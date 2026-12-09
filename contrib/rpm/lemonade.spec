@@ -77,6 +77,8 @@ Requires:       tar
 Requires:       gzip
 Requires:       xz
 Requires:       pciutils
+Recommends:     (podman or docker or docker-ce)
+Recommends:     crun
 
 %description server
 The Lemonade server subpackage contains the core LLM server and web interface.
