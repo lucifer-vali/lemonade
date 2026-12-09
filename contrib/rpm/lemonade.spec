@@ -29,7 +29,7 @@ BuildRequires:  libdrm-devel
 BuildRequires:  nlohmann-json-devel >= 3.11.3
 BuildRequires:  cli11-devel >= 2.4.2
 BuildRequires:  cpp-httplib-devel >= 0.26.0
-BuildRequires:  mbedtls-devel
+BuildRequires:  openssl-devel
 
 # lemonade-tray
 BuildRequires:  gtk3-devel
@@ -42,7 +42,6 @@ BuildRequires:  npm
 BuildRequires:  rust
 BuildRequires:  cargo
 BuildRequires:  webkit2gtk4.1-devel
-BuildRequires:  openssl-devel
 BuildRequires:  libsoup3-devel
 BuildRequires:  javascriptcoregtk4.1-devel
 
